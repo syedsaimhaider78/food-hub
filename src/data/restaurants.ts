@@ -1,0 +1,58 @@
+import type { Restaurant } from '../types';
+
+export const restaurants: Restaurant[] = [
+  {
+    id: 1,
+    name: 'Pizza Paradise',
+    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80',
+    rating: 4.5,
+    deliveryTime: '30-40',
+    cuisine: 'Italian, Pizza',
+    priceRange: '$$',
+  },
+  {
+    id: 2,
+    name: 'Burger House',
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80',
+    rating: 4.3,
+    deliveryTime: '25-35',
+    cuisine: 'American, Burgers',
+    priceRange: '$',
+  },
+  {
+    id: 3,
+    name: 'Sushi Master',
+    image: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80',
+    rating: 4.7,
+    deliveryTime: '35-45',
+    cuisine: 'Japanese, Sushi',
+    priceRange: '$$$',
+  },
+  {
+    id: 4,
+    name: 'Taco Fiesta',
+    image: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80',
+    rating: 4.4,
+    deliveryTime: '20-30',
+    cuisine: 'Mexican, Tacos',
+    priceRange: '$',
+  },
+  {
+    id: 5,
+    name: 'Green Bowl',
+    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80',
+    rating: 4.6,
+    deliveryTime: '20-30',
+    cuisine: 'Healthy, Salads',
+    priceRange: '$$',
+  },
+  {
+    id: 6,
+    name: 'Pasta Palace',
+    image: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80',
+    rating: 4.5,
+    deliveryTime: '30-40',
+    cuisine: 'Italian, Pasta',
+    priceRange: '$$',
+  },
+];
